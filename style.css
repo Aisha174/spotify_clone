@@ -1,0 +1,329 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidebar{
+    width:300px;
+    background:black;
+    position:fixed;
+    top:0;
+    left:0;
+    bottom:0;
+    padding:10px;
+}
+.sidebar-nav{
+    background-color: #1b1a1a;
+    border-radius: 10px;
+    padding:20px 10px;
+    margin-bottom: 10px;
+}
+.sidebar-nav .logo{
+    width:120px;
+}
+.sidebar-nav .logo img{
+    width:100px;
+}
+.sidebar-nav ul{
+    list-style: none;
+}
+.sidebar-nav ul li a:hover{
+   color:white;
+}
+.sidebar-nav ul li{
+    padding:10px 20px;
+}
+.sidebar-nav ul li a{
+    text-decoration: none;
+    color:white;
+    font-size: 16px;
+    font-weight: bold;
+}
+.sidebar-nav ul li a i{
+    font-size: 20px;
+    margin-right:10px;
+}
+.library::after{
+    content: '+';
+    float: right;
+    color:white;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 15px;
+}
+.create-playlist{
+    background-color: #414141;
+    padding:30px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.sidebar-scroll{
+    max-height: 200px;
+    overflow-y: auto;
+}
+.sidebar-scroll ::-webkit-scrollbar{
+   width:6px;
+}
+.sidebar-scroll ::-webkit-scrollbar-thumb{
+   background: transparent;
+   border-radius:10px;
+}
+.sidebar-scroll:hover ::-webkit-scrollbar-thumb{
+   background: rgb(245, 242, 242);
+}
+.create-playlist h4{
+    color:white;
+    font-size: 15px;
+}
+.create-playlist p{
+    color:white;
+    font-size: 12px;
+    margin:12px 0;
+}
+.create-playlist button{
+    padding:8px 15px;
+    border:0;
+    outline:0;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.privacy ul li a{
+   text-decoration: none;
+   color:#414141;
+   font-size: 12px;
+   font-weight: 600;
+   margin:0 6px;
+}
+.privacy ul li a:hover{
+   text-decoration: underline;
+   color:white;
+}
+.privacy ul{
+    list-style: none;
+    margin-top: 10px;   
+}
+.privacy ul li{
+    padding: 0 12px;
+    padding-bottom: 8px;
+}
+.eng-btn{
+    padding:20px 30px;
+}
+.eng-btn button{
+    padding:10px 30px;
+    background:transparent;
+    border:0;
+    outline: none;
+    color:white;
+    border:1px solid #818080;
+    border-radius: 20px;
+    margin:10px 0;
+}
+.eng-btn button:hover{
+    padding:11px 31px;
+    border:1px solid white;
+}
+.main-section{
+    margin-left: 300px;
+    background:#1b1a1a;
+    overflow-y: auto;
+    margin-bottom: 100px;
+}
+.main-section .top-nav{
+    padding:20px 30px;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.main-section .top-nav button {
+    background:transparent;
+    border:0;
+    outline:0;
+}
+.main-section .top-nav .prev-btn button {
+   color:rgb(104, 103, 103);
+   font-size: 22px;
+margin-right: 20px;
+}
+.top-nav .login-btn .sign-up{
+    color:rgb(104, 103, 103);
+    font-size: 16px;
+    font-weight: 600;
+    margin-right:25px;
+}
+.top-nav .login-btn .sign-up:hover{
+    color:white;
+}
+.top-nav .login-btn .login-up{
+    color:rgb(33, 32, 32);
+    font-size: 16px;
+    font-weight: 600;
+    background: white;
+    padding:6px 10px;
+    border-radius: 15px;
+}
+.top-nav .login-btn .login-up:hover{ 
+    background: white;
+}
+.spotify-playlist{
+    padding:20px 40px;
+}
+.spotify-playlist h2{
+    color:white;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.spotify-playlist .card{
+    display: flex;
+    gap:20px;
+    overflow: hidden;
+}
+
+.spotify-playlist .card .item{
+    width:160px;
+    min-width: 190px;
+    background-color: rgb(44, 43, 43);
+    cursor: pointer;
+    border-radius: 6px;
+    padding:15px;
+}
+.spotify-playlist .card .item:hover{
+    background-color:#515050;
+}
+.spotify-playlist .card .item img{
+    width:100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.spotify-playlist .item h4{
+    color:white;
+}
+.spotify-playlist .item p{
+    color:rgb(165, 162, 162);
+    font-size: 13px;
+    margin-top: 10px;
+}
+.spotify-playlist .item p:hover{
+    text-decoration: underline;
+}
+
+.spotify-playlist .item {
+    position: relative;
+}
+
+
+.spotify-playlist .item{
+    position: relative;
+}
+
+
+.spotify-playlist .play-btn{
+    position: absolute;
+    right: 15px;
+    bottom: 90px; 
+}
+
+.spotify-playlist .play-btn i{
+    background: greenyellow;
+    color: black;
+    border-radius: 70%;
+    padding: 20px;
+    font-size: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+
+.spotify-playlist .card .item:hover .play-btn i{
+    opacity:1;
+    transform: translateY(-20px);
+}
+.footer-section{
+    padding:20px 40px;
+}
+.footer-section .footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.footer-section .footer .footer-links{
+    display: flex;
+    justify-content: space-between;
+    gap:50px;
+}
+.footer-section .footer .footer-links .footer-column{
+    margin:0 12px;
+}
+.footer-section .footer .footer-links .footer-column div{
+    color:white;
+    font-weight: 600;
+    margin-bottom:12px;
+    font-size: 16px;
+}
+.footer-section .footer .footer-links .footer-column ul li{
+    list-style:none;
+    margin:6px 0;
+}
+.footer-section .footer .footer-links .footer-column ul li a{
+    text-decoration: none;
+    color:#818080;
+    font-size: 14px;
+    cursor: pointer;
+}
+.footer-section .footer .footer-links .footer-column ul li a:hover{
+    text-decoration: underline;
+    color:white;
+}
+.footer .social-links {
+    display: flex;              
+    gap: 15px;                  
+}
+
+.footer .social-links i {
+    width: 50px;                
+    height: 50px;              
+    background: #515050;       
+    color: white;               
+    border-radius: 50%;         
+
+    display: flex;             
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;            
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.footer .social-links i:hover {
+    background:#818080;     
+    transform: translateY(-3px); 
+}
+.hr{
+    margin: 20px 40px;
+    background: #818080;
+    border: 0;
+    outline-offset: 0;
+    border: 1px solid gray;
+    margin-top: 40px;
+}
+.copyright{
+    padding: 0 40px;
+    color:#818080;
+    font-size: 15px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
